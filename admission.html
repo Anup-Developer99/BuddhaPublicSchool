@@ -42,47 +42,33 @@
  }
 }
 
+
+.pause-panel{max-width:760px;margin:12px auto 0;padding:clamp(28px,6vw,58px);background:linear-gradient(145deg,#fff,#e8f0eb);border:1px solid rgba(180,138,85,.42);box-shadow:0 24px 60px rgba(16,37,54,.1);position:relative;overflow:hidden}
+.pause-panel:after{content:"";position:absolute;width:260px;height:260px;border:1px solid rgba(180,138,85,.25);border-radius:50%;right:-110px;top:-120px;box-shadow:0 0 0 30px rgba(180,138,85,.05),0 0 0 60px rgba(180,138,85,.035);pointer-events:none}
+.pause-icon{width:48px;height:48px;display:grid;place-items:center;border:1px solid #b48a55;border-radius:50%;color:#8a7048;font-size:22px;margin-bottom:26px}
+.pause-panel h2{font:600 clamp(34px,5vw,56px)/1.08 var(--serif);letter-spacing:-.04em;color:#18394a;margin:18px 0}
+.pause-panel h2 em{color:#648b7e;font-weight:500}
+.pause-panel>p{max-width:520px;color:#637781;font-size:14px;line-height:1.8}
+.pause-contact{margin:30px 0;padding:18px 0;border-top:1px solid #d6e0dc;border-bottom:1px solid #d6e0dc}
+.pause-contact small{display:block;font-size:9px;letter-spacing:.2em;color:#648b7e;margin-bottom:8px;font-weight:700}
+.pause-contact strong{font:500 24px var(--serif);color:#18394a}
+.pause-contact a:hover{color:#648b7e}
+
 </style></head><body>
 <header class="nav"><a class="brand" href="index.html"><span class="mark">B</span><span>BUDDHA PUBLIC SCHOOL<small>HETIMPUR · DEORIA</small></span></a><button class="menu" id="menu" aria-label="Open navigation">☰</button>
 <nav class="links" id="links"><a href="index.html">Home</a><a href="classes.html">Classes</a><a href="fees.html">Fee structure</a><a href="gallery.html">Gallery</a><a class="active" href="admission.html">Apply for admission</a><a href="index.html#contact">Contact</a></nav></header>
 <section class="hero"><div class="eyebrow">ADMISSIONS · ENQUIRY FORM</div><h1>Begin a journey<br><em>of learning.</em></h1><p>Share the details below to send an admission enquiry to Buddha Public School, Hetimpur, Deoria. The school will confirm seat availability, eligibility, documents, fees and the next steps.</p></section>
-<main class="wrap"><p class="intro">Please complete the fields marked <b>*</b>. A parent or legal guardian should submit this enquiry. After you click the button, WhatsApp will open with a formatted message for you to review and send.</p>
-<form id="admissionForm">
-<section class="form-section"><h2 class="section-title"><span>01</span> Student information</h2><div class="grid">
-<div class="field"><label for="student">Student's full name <b>*</b></label><input id="student" name="student" autocomplete="name" required maxlength="90" placeholder="Enter student's full name"></div>
-<div class="field"><label for="dob">Date of birth</label><input id="dob" name="dob" type="date"></div>
-<div class="field"><label for="gender">Gender</label><select id="gender" name="gender"><option value="">Prefer not to say</option><option>Male</option><option>Female</option><option>Other</option></select></div>
-<div class="field"><label for="class">Class applying for <b>*</b></label><select id="class" name="class" required><option value="">Select class</option><option>Play Group</option><option>Nursery</option><option>LKG</option><option>UKG</option><option>Class I</option><option>Class II</option><option>Class III</option><option>Class IV</option><option>Class V</option><option>Class VI</option><option>Class VII</option><option>Class VIII</option><option>Class IX</option><option>Class X</option><option>Class XI</option><option>Class XII</option></select><span class="hint">Class availability and eligibility are subject to confirmation by the school.</span></div>
-<div class="field"><label for="previous">Previous school</label><input id="previous" name="previous" maxlength="120" placeholder="Name of previous school, if applicable"></div>
-<div class="field"><label for="lastClass">Last class completed</label><input id="lastClass" name="lastClass" maxlength="40" placeholder="e.g. Class IV / Not applicable"></div>
-</div></section>
-<section class="form-section"><h2 class="section-title"><span>02</span> Parent / guardian details</h2><div class="grid">
-<div class="field"><label for="parent">Parent / guardian full name <b>*</b></label><input id="parent" name="parent" required maxlength="90" placeholder="Enter parent or guardian name"></div>
-<div class="field"><label for="relation">Relationship to student <b>*</b></label><select id="relation" name="relation" required><option value="">Select relationship</option><option>Father</option><option>Mother</option><option>Legal guardian</option><option>Other</option></select></div>
-<div class="field"><label for="phone">Mobile / WhatsApp number <b>*</b></label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required pattern="[0-9+() -]{10,18}" maxlength="18" placeholder="Your contact number"></div>
-<div class="field"><label for="alternate">Alternate contact number</label><input id="alternate" name="alternate" type="tel" inputmode="tel" pattern="[0-9+() -]{10,18}" maxlength="18" placeholder="Optional"></div>
-<div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" maxlength="120" placeholder="name@example.com"></div>
-<div class="field"><label for="occupation">Parent / guardian occupation</label><input id="occupation" name="occupation" maxlength="90" placeholder="Optional"></div>
-<div class="field full"><label for="address">Residential address <b>*</b></label><textarea id="address" name="address" required maxlength="350" placeholder="Village / locality, post office, district and PIN code"></textarea></div>
-</div></section>
-<section class="form-section"><h2 class="section-title"><span>03</span> Admission preferences</h2><div class="grid">
-<div class="field"><label for="session">Admission session</label><select id="session" name="session"><option value="">Please advise me</option><option>2026–27</option><option>2027–28</option><option>Other / To be confirmed</option></select></div>
-<div class="field"><label for="transport">Transport requirement</label><select id="transport" name="transport"><option>Need transport information</option><option>Yes, transport required</option><option>No transport required</option><option>Not decided</option></select></div>
-<div class="field full"><label for="message">Questions or additional information</label><textarea id="message" name="message" maxlength="500" placeholder="Mention any questions about admission, documents, school timings or facilities."></textarea></div>
-</div></section>
-<label class="consent"><input type="checkbox" id="consent" required><span>I confirm that I am the student's parent / legal guardian or authorised representative, and I agree to share these details with the school for admission enquiry purposes. <b>*</b></span></label>
-<button class="submit" type="submit">Apply for Registration <span>↗</span></button>
-<p class="privacy">Please do not enter Aadhaar numbers, bank details, passwords or other highly sensitive information in this enquiry form. Your details are placed into a WhatsApp message on your device; review the message before sending.</p>
-</form></main>
+<main class="wrap">
+<section class="pause-panel" aria-labelledby="pauseTitle">
+<div class="pause-icon">↗</div>
+<div class="eyebrow">ADMISSION ENQUIRIES</div>
+<h2 id="pauseTitle">Online submissions are<br><em>temporarily paused.</em></h2>
+<p>WhatsApp-based admission form submissions have been paused for now. No form details will be sent from this page.</p>
+<div class="pause-contact"><small>CONTACT THE SCHOOL</small><strong><a href="tel:+919838701760">+91 98387 01760</a></strong></div>
+<a class="submit" href="index.html">Back to website <span>↗</span></a>
+</section>
+</main>
 <footer class="footer"><span><b>BUDDHA PUBLIC SCHOOL</b> · HETIMPUR, DEORIA</span><span class="school-motto"><b>विद्या ददाति विनयम्</b><small>VIDYĀ DADĀTI VINAYAM · KNOWLEDGE GIVES HUMILITY</small></span><span>© 2026 BPS</span></footer>
 <script>
 const menu=document.getElementById('menu'),links=document.getElementById('links');menu.addEventListener('click',()=>{links.classList.toggle('open');menu.textContent=links.classList.contains('open')?'×':'☰'});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
-document.getElementById('admissionForm').addEventListener('submit',event=>{event.preventDefault();const form=event.currentTarget;if(!form.reportValidity())return;const value=id=>document.getElementById(id).value.trim()||'Not provided';const lines=[
-'*BUDDHA PUBLIC SCHOOL — ADMISSION ENQUIRY*','_Hetimpur, Deoria_','',
-'*STUDENT INFORMATION*','• *Student name:* '+value('student'),'• *Date of birth:* '+value('dob'),'• *Gender:* '+value('gender'),'• *Class applying for:* '+value('class'),'• *Previous school:* '+value('previous'),'• *Last class completed:* '+value('lastClass'),'',
-'*PARENT / GUARDIAN DETAILS*','• *Name:* '+value('parent'),'• *Relationship:* '+value('relation'),'• *Mobile / WhatsApp:* '+value('phone'),'• *Alternate number:* '+value('alternate'),'• *Email:* '+value('email'),'• *Occupation:* '+value('occupation'),'• *Address:* '+value('address'),'',
-'*ADMISSION PREFERENCES*','• *Session:* '+value('session'),'• *Transport:* '+value('transport'),'• *Additional information:* '+value('message'),'',
-'Please guide me regarding seat availability, eligibility, required documents, fee structure and the next steps for admission.','',
-'_This enquiry was prepared through the school website._'
-];const url='https://wa.me/919838701760?text='+encodeURIComponent(lines.join('\n'));window.open(url,'_blank','noopener,noreferrer');});
 </script></body></html>
