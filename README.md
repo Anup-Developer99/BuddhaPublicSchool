@@ -1,6 +1,6 @@
 # Buddha Public School — Website
 
-A responsive, single-page website for **Buddha Public School**, Timpur, Deoria.
+A responsive, single-page website for **Buddha Public School**, Hetimpur, Deoria.
 
 ## Built with
 - HTML, CSS and vanilla JavaScript
@@ -16,4 +16,4 @@ Open `index.html` in a browser.
 This is a static site. Deploy from the repository root using GitHub Pages or Cloudflare Pages. No build command is required; the output directory is the repository root.
 
 ## Content verification
-The site uses the supplied school details: CBSE curriculum, English-medium, Timpur, Deoria. Phone, email, admission dates, affiliation number, exact street address and school-owned photographs were not supplied, so they are intentionally not fabricated. Replace illustrative stock photos with approved school photos before public launch.
+The site uses the supplied school details: CBSE curriculum, English-medium, Hetimpur, Deoria. Phone, email, admission dates, affiliation number, exact street address and school-owned photographs were not supplied, so they are intentionally not fabricated. Replace illustrative stock photos with approved school photos before public launch.
