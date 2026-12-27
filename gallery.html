@@ -12,6 +12,34 @@
 /* Highlight key information pages in every internal page navigation */
 .links a.nav-highlight{opacity:1;color:#d7edf3;padding:10px 12px;border:1px solid rgba(169,200,210,.48);border-radius:3px;background:rgba(169,200,210,.12);box-shadow:inset 0 -2px 0 rgba(169,200,210,.28)}.links a.nav-highlight:hover{background:var(--ice);color:var(--navy)}.links a[href="admission.html"]{background:var(--ice);color:var(--navy);padding:10px 13px;font-weight:800;opacity:1;border-radius:2px}
 @media(max-width:650px){.links a.nav-highlight{width:100%}}
+
+/* Stronger, consistent navigation emphasis */
+.navlinks a.nav-highlight,.links a.nav-highlight{
+  opacity:1!important;color:#f2e2bd!important;
+  padding:11px 14px!important;border:1px solid rgba(216,183,121,.78)!important;
+  border-radius:4px;background:linear-gradient(135deg,rgba(216,183,121,.22),rgba(169,200,210,.12))!important;
+  box-shadow:0 4px 16px rgba(0,0,0,.14),inset 0 -2px 0 rgba(216,183,121,.42);
+  font-weight:800;transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+}
+.navlinks a.nav-highlight:hover,.links a.nav-highlight:hover{
+  color:#101d2b!important;background:#e4c98f!important;transform:translateY(-2px);
+  box-shadow:0 7px 20px rgba(216,183,121,.24);
+}
+.navlinks a[href="admission.html"],.links a[href="admission.html"]{
+  opacity:1!important;color:#101d2b!important;background:#e4c98f!important;
+  border:1px solid #f2dfb3!important;border-radius:4px;padding:12px 16px!important;
+  font-weight:900;box-shadow:0 4px 16px rgba(216,183,121,.22);
+}
+.navlinks a[href="admission.html"]:hover,.links a[href="admission.html"]:hover{
+  background:#f2dfb3!important;transform:translateY(-2px);
+}
+@media(max-width:850px){
+ .navlinks a.nav-highlight,.links a.nav-highlight,
+ .navlinks a[href="admission.html"],.links a[href="admission.html"]{
+  width:100%;padding:12px 14px!important;
+ }
+}
+
 </style><title>Gallery | Buddha Public School</title><meta name="description" content="A visual gallery page for Buddha Public School, Hetimpur, Deoria."></head><body>
 <header class="nav"><a class="brand" href="index.html"><span class="mark">B</span><span>BUDDHA PUBLIC SCHOOL<small>HETIMPUR · DEORIA</small></span></a>
 <button class="menu" id="menu" aria-label="Open navigation">☰</button>
