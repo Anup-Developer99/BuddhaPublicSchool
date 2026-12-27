@@ -9,7 +9,7 @@ A responsive, single-page website for **Buddha Public School**, Hetimpur, Deoria
 - Academic pathway section from Play Group through Class XII
 - Subject laboratory feature section for Physics, Chemistry, Biology and Computer Science
 - Multi-cursor animated hero choreography, cream paper-note overlays, marquee and scroll-triggered reveals
-- Reduced-motion accessibility support
+- Reduced-motion accessibility support\n- Refined responsive layouts for mobile screens, touch-friendly navigation and stacked content sections\n- Improved image gallery sizing, captions, cropping and loading behavior
 
 ## Run locally
 Open `index.html` in a browser.
