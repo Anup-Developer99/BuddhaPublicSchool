@@ -73,6 +73,130 @@
 @media(max-width:850px){.lab-gallery{grid-template-columns:1fr 1fr}.lab-photo:last-child{display:none}}
 @media(max-width:560px){.lab-gallery{grid-template-columns:1fr}.lab-photo{height:210px}.lab-photo:last-child{display:block}}
 
+
+/* Responsive refinement: image-led sections, spacing and touch layouts */
+img{max-width:100%}
+.lab-gallery{grid-template-columns:1.2fr .9fr .9fr;gap:18px}
+.lab-photo{height:270px;border-radius:4px;box-shadow:0 14px 34px rgba(18,49,65,.10)}
+.lab-photo:first-child{height:310px}
+.lab-photo img{object-position:center;will-change:transform}
+.lab-photo figcaption{font-size:10px;letter-spacing:.09em;padding:34px 16px 15px}
+.intro-photo,.campus-visual,.hero-bg{background-repeat:no-repeat}
+.intro-photo{box-shadow:18px 18px 0 rgba(169,200,210,.24)}
+.campus-visual{border-radius:3px;box-shadow:0 18px 42px rgba(18,49,65,.12)}
+.grade-card,.lab-card,.feature-card{border-radius:4px}
+.admission-details{border-radius:4px}
+.btn,.nav-cta{min-height:46px}
+@media(max-width:1024px){
+ .section{padding:94px 6vw}
+ .intro{gap:6vw}
+ .grade-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .lab-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .lab-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .lab-photo,.lab-photo:first-child{height:245px}
+ .lab-photo:last-child{display:block;grid-column:1/-1;height:260px}
+ .hero{padding-left:7vw;padding-right:7vw}
+}
+@media(max-width:700px){
+ html{scroll-padding-top:72px}
+ .nav{height:72px;padding:0 5vw}
+ .brand{gap:9px;font-size:12px;letter-spacing:-.02em}
+ .brand-mark{width:36px;height:36px;font-size:19px}
+ .brand small{font-size:8px}
+ .navlinks{top:72px;padding:22px 6vw 26px;gap:0;background:rgba(16,29,43,.98);backdrop-filter:blur(14px)}
+ .navlinks a{width:100%;padding:14px 0;border-bottom:1px solid #ffffff18;font-size:11px}
+ .menu{width:44px;height:44px;display:grid;place-items:center;font-size:25px}
+ .hero{height:auto;min-height:760px;max-height:none;padding:120px 6vw 112px;align-items:center}
+ .hero-bg{background-position:58% center}
+ .hero-content{width:100%}
+ .eyebrow{font-size:9px;letter-spacing:.17em}
+ .hero h1{font-size:clamp(48px,12vw,76px);line-height:1.02;margin:23px 0 18px}
+ .hero-copy{font-size:14px;line-height:1.75;max-width:440px}
+ .hero-actions{display:grid;grid-template-columns:1fr;gap:10px;margin-top:25px;max-width:360px}
+ .hero-actions .btn{justify-content:space-between;width:100%;padding:14px 16px;font-size:10px}
+ .hero-meta{left:6vw;right:6vw;bottom:25px;gap:10px;font-size:7px;letter-spacing:.1em}
+ .hero-meta .scroll-cue{display:none}
+ .hero-index{font-size:13px}
+ .pointer{opacity:.75;scale:.78}
+ .p1{top:17%;right:5%}.p2{top:53%;right:2%}.p3{top:74%;right:22%}.p4{top:12%;right:33%}
+ .section{padding:72px 6vw}
+ .section h2{font-size:clamp(35px,9vw,52px);line-height:1.08;margin:16px 0}
+ .section-kicker{font-size:9px;letter-spacing:.16em}
+ .intro{grid-template-columns:1fr;gap:42px}
+ .intro-copy{font-size:14px;line-height:1.8}
+ .intro-art{min-height:340px;margin:0 4px 8px}
+ .intro-photo{inset:0 7% 7% 0;background-position:center}
+ .leaf-stamp{width:60px;height:60px;top:-15px;font-size:23px}
+ .art-note{width:58%;padding:18px}
+ .art-note strong{font-size:27px}
+ .art-note span{font-size:8px}
+ .paper-note{width:145px;padding:14px}
+ .note-one{left:-5px;top:8px}
+ .note-one strong{font-size:16px}
+ .note-one p{font-size:10px}
+ .stats{padding:26px 6vw}
+ .stat{padding:17px 0}
+ .stat strong{font-size:27px;margin-bottom:5px}
+ .stat span{font-size:9px}
+ .section-head{gap:12px;margin-bottom:30px}
+ .section-head p{font-size:12px;line-height:1.7;margin:0}
+ .grade-grid,.lab-grid{grid-template-columns:1fr;gap:12px}
+ .grade-card{padding:22px;min-height:0}
+ .grade-card span,.lab-card>span{font-size:8px;margin-bottom:12px}
+ .grade-card strong{font-size:22px}
+ .grade-card p,.lab-card p{font-size:12px;line-height:1.75}
+ .lab-gallery{grid-template-columns:1fr;gap:12px;margin-bottom:18px}
+ .lab-photo,.lab-photo:first-child,.lab-photo:last-child{grid-column:auto;display:block;height:220px}
+ .lab-photo img{object-position:center 42%}
+ .lab-photo figcaption{font-size:9px}
+ .lab-card{min-height:0;padding:24px;display:grid;grid-template-columns:52px 1fr;column-gap:15px;align-items:center}
+ .lab-symbol{grid-row:1/3;width:46px;height:46px;margin:0}
+ .lab-card>span{align-self:end;margin:0 0 5px}
+ .lab-card h3{font-size:21px;margin:0 0 8px}
+ .lab-card p{grid-column:1/-1;margin-top:14px}
+ .academic-note{font-size:10px;line-height:1.65}
+ .cards{grid-template-columns:1fr;gap:12px}
+ .feature-card{min-height:0;padding:25px}
+ .feature-card .card-icon{margin:18px 0}
+ .feature-card h3{font-size:23px}
+ .feature-card p{font-size:12px}
+ .note-three{width:170px;margin:18px 0 0 auto}
+ .quote-band{padding:75px 7vw}
+ .quote-mark{font-size:62px}
+ .quote-band blockquote{font-size:clamp(25px,7vw,36px);line-height:1.25;margin:20px auto}
+ .quote-band p{font-size:8px;letter-spacing:.15em}
+ .campus{grid-template-columns:1fr;gap:42px}
+ .campus-visual{height:300px;margin:0 5px 0 0;background-position:center}
+ .note-campus{left:-5px;bottom:15px;width:155px}
+ .campus-points{gap:14px;margin:24px 0}
+ .campus-points div{font-size:11px}
+ .campus-points b{font-size:16px}
+ .admissions{grid-template-columns:1fr;gap:28px}
+ .admission-details{padding:22px}
+ .admission-details>div{padding:14px 0}
+ .admission-details strong{font-size:18px;overflow-wrap:anywhere}
+ .contact{grid-template-columns:1fr;padding:72px 6vw;gap:30px}
+ .contact h2{font-size:clamp(39px,10vw,58px)}
+ .contact-panel{padding:22px}
+ .contact-row{padding:15px 0}
+ .contact-row strong{font-size:17px;overflow-wrap:anywhere}
+ .footer{padding:25px 6vw;line-height:1.7;gap:9px;font-size:9px}
+}
+@media(max-width:380px){
+ .hero{min-height:730px;padding-top:112px}
+ .hero h1{font-size:46px}
+ .hero-meta{font-size:6px}
+ .intro-art{min-height:300px}
+ .campus-points{grid-template-columns:1fr}
+ .lab-card{padding:20px}
+}
+@media(hover:none){
+ .lab-photo:hover img,.feature-card:hover,.lab-card:hover{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+ .lab-photo img{transition:none}
+}
+
 </style>
 </head>
 <body>
@@ -120,9 +244,9 @@
 <section class="section labs" id="laboratories">
 <div class="section-head reveal"><div><div class="section-kicker">03 — Learning by investigation</div><h2>Science beyond<br>the <em>textbook.</em></h2></div><p>Practical learning helps students connect scientific ideas with observation, evidence and real-world questions.</p></div>
 <div class="lab-gallery">
-<figure class="lab-photo"><img src="https://images.unsplash.com/photo-1693932038683-7c35401f5307?auto=format&fit=crop&fm=jpg&q=85&w=1400" alt="Laboratory glassware and scientific equipment" loading="lazy"><figcaption>Laboratory equipment · Unsplash / Ryan Kim</figcaption></figure>
-<figure class="lab-photo"><img src="https://images.unsplash.com/photo-1758573467240-f944226c2026?auto=format&fit=crop&fm=jpg&q=85&w=1400" alt="Microscope and laboratory research equipment" loading="lazy"><figcaption>Microscopy · Unsplash / Navy Medicine</figcaption></figure>
-<figure class="lab-photo"><img src="https://images.unsplash.com/photo-1758685848543-5c8ba81bc822?auto=format&fit=crop&fm=jpg&q=85&w=1400" alt="Students exploring science in a laboratory" loading="lazy"><figcaption>Chemistry research · Unsplash / Vitaly Gariev</figcaption></figure>
+<figure class="lab-photo"><img src="https://images.unsplash.com/photo-1693932038683-7c35401f5307?auto=format&fit=crop&fm=jpg&q=85&w=1400" alt="Laboratory glassware and scientific equipment" loading="lazy" decoding="async"><figcaption>Laboratory equipment · Unsplash / Ryan Kim</figcaption></figure>
+<figure class="lab-photo"><img src="https://images.unsplash.com/photo-1758573467240-f944226c2026?auto=format&fit=crop&fm=jpg&q=85&w=1400" alt="Microscope and laboratory research equipment" loading="lazy" decoding="async"><figcaption>Microscopy · Unsplash / Navy Medicine</figcaption></figure>
+<figure class="lab-photo"><img src="https://images.unsplash.com/photo-1758685848543-5c8ba81bc822?auto=format&fit=crop&fm=jpg&q=85&w=1400" alt="Students exploring science in a laboratory" loading="lazy" decoding="async"><figcaption>Chemistry research · Unsplash / Vitaly Gariev</figcaption></figure>
 </div>
 <div class="lab-grid">
 <article class="lab-card reveal"><div class="lab-symbol">Φ</div><span>01 / EXPERIMENT & MEASURE</span><h3>Physics Laboratory</h3><p>Explore motion, force, light, electricity and measurement through demonstrations and practical investigations.</p></article>
