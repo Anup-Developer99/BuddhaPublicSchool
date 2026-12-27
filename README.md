@@ -6,7 +6,7 @@ A responsive, single-page website for **Buddha Public School**, Hetimpur, Deoria
 - HTML, CSS and vanilla JavaScript
 - Responsive layout for mobile, tablet and desktop
 - Green-biotic visual identity: forest green, emerald, warm cream and antique gold
-- Animated hero pointers, subtle cursor glow, marquee and scroll-triggered reveals
+- Multi-cursor animated hero choreography, subtle cursor glow, cream paper-note overlays, marquee and scroll-triggered reveals
 - Reduced-motion accessibility support
 
 ## Run locally
