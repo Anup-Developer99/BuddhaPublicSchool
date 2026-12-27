@@ -229,6 +229,30 @@ img{max-width:100%}
  }
 }
 
+
+/* Visual refinement — richer grading, cleaner highlights and lab image windows */
+:root{--forest:#102536;--green:#1b4650;--moss:#628b83;--cream:#eaf0e8;--paper:#f5f4ed;--copper:#b48a55;--gold:#e0c58f;--ink:#1b3038;--muted:#65777a;--line:rgba(20,48,56,.16)}
+.hero-bg{filter:saturate(.82) contrast(1.16) brightness(.82) hue-rotate(-4deg)}
+.hero:after{background:radial-gradient(ellipse at 78% 35%,rgba(224,197,143,.24),transparent 42%),linear-gradient(135deg,transparent 56%,rgba(224,197,143,.12))}
+.section-kicker,.card-no,.lab-symbol{color:#668b7f}
+.section h2 em{color:#648c80}
+.nav-cta,.btn{border-color:rgba(224,197,143,.88)}
+.btn-primary{background:linear-gradient(120deg,#e0c58f,#c6d7c6);border-color:#e0c58f;color:#142d38;box-shadow:0 8px 24px rgba(16,37,54,.14)}
+.navlinks a.nav-highlight{border-color:rgba(224,197,143,.72)!important;background:linear-gradient(135deg,rgba(224,197,143,.2),rgba(169,200,210,.1))!important}
+.lab-gallery{grid-template-columns:1.15fr 1fr 1fr;gap:18px;margin:0 0 30px}
+.lab-photo{height:285px!important;border:1px solid rgba(224,197,143,.62);border-radius:5px;background:#dce7e3;box-shadow:0 18px 38px rgba(16,37,54,.13);isolation:isolate}
+.lab-photo:first-child{height:320px!important}
+.lab-photo img{filter:saturate(.92) contrast(1.14) brightness(.97)!important;transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .7s!important}
+.lab-photo:after{content:"";position:absolute;inset:8px;border:1px solid rgba(255,255,255,.3);pointer-events:none}
+.lab-photo:hover img{transform:scale(1.06);filter:saturate(1.08) contrast(1.14) brightness(1.02)!important}
+.lab-photo figcaption{z-index:1;padding:38px 16px 15px;background:linear-gradient(transparent,rgba(9,26,37,.88));font-size:10px;letter-spacing:.1em}
+.lab-card{background:linear-gradient(145deg,#fbfcf7,#e8f0eb);border-color:rgba(70,112,101,.22);box-shadow:0 12px 30px rgba(24,55,70,.055)}
+.lab-card:hover{border-color:#b48a55;box-shadow:0 18px 36px rgba(24,55,70,.11)}
+.admissions{background:linear-gradient(125deg,#eef2e8,#dce9e7 55%,#e8e4d7)}
+.admission-details{background:linear-gradient(145deg,#102536,#1d4650);border-color:rgba(224,197,143,.7);box-shadow:0 22px 48px rgba(16,37,54,.18)}
+@media(max-width:1024px){.lab-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.lab-photo,.lab-photo:first-child{height:250px!important}.lab-photo:last-child{grid-column:1/-1;height:270px!important}}
+@media(max-width:700px){.lab-gallery{grid-template-columns:1fr;gap:13px}.lab-photo,.lab-photo:first-child,.lab-photo:last-child{height:225px!important;grid-column:auto}.lab-photo img{object-position:center 42%}}
+
 </style>
 </head>
 <body>
@@ -300,7 +324,7 @@ img{max-width:100%}
 <section class="section campus" id="campus">
 <div class="campus-visual reveal"><aside class="paper-note note-campus"><small>OUR BELIEF</small><strong>Knowledge is a journey.</strong><p>Keep asking. Keep growing.</p></aside></div><div class="campus-copy reveal delay-1"><div class="section-kicker">05 — Our approach</div><h2>Rooted in values.<br><em>Ready for the world.</em></h2><p>Education should help children build a strong foundation while staying curious about what lies ahead. With an English-medium learning environment and the CBSE curriculum, Buddha Public School looks towards a future shaped by knowledge, thoughtful action and confidence.</p><div class="campus-points"><div><b>01</b>Curiosity & discovery</div><div><b>02</b>Knowledge & understanding</div><div><b>03</b>Confidence & character</div><div><b>04</b>A growth mindset</div></div><a class="btn" style="border-color:var(--green)" href="#contact">Get in touch <span>↗</span></a></div>
 </section>
-<section class="section admissions" id="admissions"><div class="admissions-copy reveal"><div class="section-kicker">06 — Admissions</div><h2>Take the next step<br><em>towards learning.</em></h2><p>Interested in admission at Buddha Public School? Contact the school directly to ask about available classes, eligibility, required documents, fees and the application process.</p><a class="btn btn-primary" href="admission.html">Apply for admission · Start online enquiry <span>↗</span></a><p class="admission-note">This button connects you to the school by phone. Online application submission is not currently available on this website.</p></div><div class="admission-details reveal delay-1"><div><small>UDISE CODE</small><strong>09601803709</strong></div><div><small>YEAR OF ESTABLISHMENT</small><strong>2015</strong></div><div><small>POSTAL ADDRESS</small><strong>Buddha Public School, Hetimpur, Deoria, Uttar Pradesh – 274206</strong><p>Hetimpur, Desahi Deoria, Deoria, Uttar Pradesh.</p></div></div></section>\n<section class="contact" id="contact"><div class="reveal"><div class="section-kicker" style="color:var(--gold)">06 — Start a conversation</div><h2>Every big journey<br>starts with <em>a question.</em></h2><p>Want to know more about Buddha Public School? Connect with the school to learn about admissions, the academic programme and visiting the campus.</p><a class="btn btn-primary" href="https://maps.app.goo.gl/7oMmmNvyRDVYYAb68" target="_blank" rel="noopener">Find us on map <span>↗</span></a></div>
+<section class="section admissions" id="admissions"><div class="admissions-copy reveal"><div class="section-kicker">06 — Admissions</div><h2>Take the next step<br><em>towards learning.</em></h2><p>Interested in admission at Buddha Public School? Contact the school directly to ask about available classes, eligibility, required documents, fees and the application process.</p><a class="btn btn-primary" href="admission.html">Admission information <span>↗</span></a><p class="admission-note">Online WhatsApp admission submissions are temporarily paused. Please contact the school by phone.</p></div><div class="admission-details reveal delay-1"><div><small>UDISE CODE</small><strong>09601803709</strong></div><div><small>YEAR OF ESTABLISHMENT</small><strong>2015</strong></div><div><small>POSTAL ADDRESS</small><strong>Buddha Public School, Hetimpur, Deoria, Uttar Pradesh – 274206</strong><p>Hetimpur, Desahi Deoria, Deoria, Uttar Pradesh.</p></div></div></section>\n<section class="contact" id="contact"><div class="reveal"><div class="section-kicker" style="color:var(--gold)">06 — Start a conversation</div><h2>Every big journey<br>starts with <em>a question.</em></h2><p>Want to know more about Buddha Public School? Connect with the school to learn about admissions, the academic programme and visiting the campus.</p><a class="btn btn-primary" href="https://maps.app.goo.gl/7oMmmNvyRDVYYAb68" target="_blank" rel="noopener">Find us on map <span>↗</span></a></div>
 <div class="contact-panel reveal delay-2"><div class="contact-row"><small>School</small><strong>Buddha Public School</strong></div><div class="contact-row"><small>Phone</small><strong><a href="tel:+919838701760">+91 98387 01760 ↗</a></strong></div><div class="contact-row"><small>Postal address</small><strong>Buddha Public School, Hetimpur, Deoria, Uttar Pradesh – 274206</strong></div><div class="contact-row"><small>UDISE code</small><strong>09601803709</strong></div><div class="contact-row"><small>Established</small><strong>2015</strong></div><div class="contact-row"><small>Location</small><strong><a href="https://maps.app.goo.gl/7oMmmNvyRDVYYAb68" target="_blank" rel="noopener">Hetimpur, Deoria, Uttar Pradesh ↗</a></strong></div><div class="contact-row"><small>Academic board</small><strong>CBSE curriculum</strong></div><div class="contact-row"><small>Medium</small><strong>English medium</strong></div><p class="contact-note">For verified phone numbers, email, admission dates and office hours, please contact the school directly. These details can be added here once confirmed.</p></div>
 </section>
 </main>
